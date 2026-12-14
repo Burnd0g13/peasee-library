@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "notes": "PeaSee's program library: Windows programs explained in plain English. kind: app | service | driver | sync | updater | telemetry | security | helper | windows. verdict: keep | optional | remove | review. confidence: high (default) | medium | low. match.fallbackPath: a vendor folder, used only to explain programs that aren't in the library. 'notes' adds a line when settings.json lists that profile (e.g. audio).",
   "entries": [
     {
@@ -4835,6 +4835,20 @@
       },
       "what": "Programming tool. It leaves helper processes running while open.",
       "advice": "Nothing to do. Close it when you're done."
+    },
+    {
+      "id": "dotnet",
+      "name": "Microsoft .NET",
+      "vendor": "Microsoft",
+      "kind": "app",
+      "verdict": "keep",
+      "match": {
+        "process": [
+          "dotnet"
+        ]
+      },
+      "what": "Runs programs built with Microsoft's .NET. Developer tools (Visual Studio, VS Code, build scripts) leave it running for a few minutes after building something, then it closes by itself.",
+      "advice": "Nothing to do: if you've just built or run a .NET program, it goes away on its own. If it stays heavy for hours, restart the PC."
     },
     {
       "id": "vs-installer",
