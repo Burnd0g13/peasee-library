@@ -1,4 +1,12 @@
 {
   "note": "Programs the daily research task has handled, so nothing is researched twice. status: added | unclear | skipped",
-  "files": {}
+  "files": {
+    "appvshnotify": {
+      "status": "added",
+      "date": "2026-12-16",
+      "id": "auto-appvshnotify",
+      "submissions": 1,
+      "note": "Microsoft App-V shell notifier, ships with Office Click-to-Run"
+    }
+  }
 }

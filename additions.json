@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "auto-appvshnotify",
+      "name": "Microsoft Office app helper (AppVShNotify)",
+      "vendor": "Microsoft",
+      "kind": "helper",
+      "verdict": "keep",
+      "confidence": "medium",
+      "match": {
+        "process": [
+          "AppVShNotify"
+        ]
+      },
+      "what": "A small Microsoft helper that usually comes with Office. It helps Windows recognise Office apps that were installed over the internet, and it normally uses very little of your PC.",
+      "advice": "Keep it if you use Word, Excel or Outlook. If you don't use Office, uninstall Office in Settings > Apps instead of deleting this file.",
+      "researched": "2026-12-16"
+    }
+  ]
+}
