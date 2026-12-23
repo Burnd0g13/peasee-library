@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "entries": [
     {
       "id": "auto-appvshnotify",
@@ -16,6 +16,22 @@
       "what": "A small Microsoft helper that usually comes with Office. It helps Windows recognise Office apps that were installed over the internet, and it normally uses very little of your PC.",
       "advice": "Keep it if you use Word, Excel or Outlook. If you don't use Office, uninstall Office in Settings > Apps instead of deleting this file.",
       "researched": "2026-12-16"
+    },
+    {
+      "id": "auto-ms-teamsupdate",
+      "name": "Microsoft Teams updater",
+      "vendor": "Microsoft",
+      "kind": "updater",
+      "verdict": "keep",
+      "confidence": "medium",
+      "match": {
+        "process": [
+          "ms-teamsupdate"
+        ]
+      },
+      "what": "The part of the new Microsoft Teams that checks for and installs Teams updates. It runs when Teams starts and every few hours in the background, then closes again.",
+      "advice": "Keep it if you use Teams, so it stays up to date and secure. If you never use Teams, uninstall 'Microsoft Teams' in Settings > Apps and this goes with it.",
+      "researched": "2026-12-23"
     }
   ]
 }

@@ -7,6 +7,13 @@
       "id": "auto-appvshnotify",
       "submissions": 1,
       "note": "Microsoft App-V shell notifier, ships with Office Click-to-Run"
+    },
+    "ms-teamsupdate": {
+      "status": "added",
+      "date": "2026-12-23",
+      "id": "auto-ms-teamsupdate",
+      "submissions": 1,
+      "note": "Updater for the new Microsoft Teams (MSIX, WindowsApps)"
     }
   }
 }
